@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import "./App.css";
-
+// photoBooth
 const FILTERS = ["none", "grayscale", "vintage", "warm", "cool", "sepia"];
 
 export default function App() {
