@@ -1,5 +1,7 @@
 # Jen's PhotoBooth ★
 
+**▶ Try it: https://jennifercheng11111.github.io/PhotoBooth/**
+
 A little photobooth that runs in the browser. Pick a theme, pick 4, 3, 2 or 1 photos, smile through the 3-2-1 countdowns (the screen flashes after each photo), then download your strip.
 
 ## The files
@@ -28,7 +30,7 @@ Allow camera access when the browser asks. (Browsers only allow the camera on `l
 2. On GitHub, open **Settings → Pages**.
 3. Under **Source**, choose **Deploy from a branch**, pick `main` and `/ (root)`, and save.
 
-After a minute it's live at `https://iijee13.github.io/PhotoBooth/`. Every push updates it.
+After a minute it's live at `https://jennifercheng11111.github.io/PhotoBooth/`. Every push updates it.
 
 ## Add a theme
 
