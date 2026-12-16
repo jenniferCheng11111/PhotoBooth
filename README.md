@@ -1,70 +1,35 @@
-# Getting Started with Create React App
+# Jen's PhotoBooth ★
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A little photobooth that runs in the browser. Pick a theme, pick 4, 3, 2 or 1 photos, smile through the 3-2-1 countdowns (the screen flashes after each photo), then download your strip.
 
-## Available Scripts
+## The files
 
-In the project directory, you can run:
+| File         | What it does                                                    |
+| ------------ | --------------------------------------------------------------- |
+| `index.html` | the five screens: home → theme → frame → booth → result          |
+| `style.css`  | how the pages look (stripes, cut-out letters, paper buttons)    |
+| `app.js`     | moving between screens, the camera, countdown, flash, download  |
+| `themes.js`  | the 8 frame themes, drawn in code                               |
 
-### `npm start`
+No build step, no `npm install`, no `node_modules`.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Run it on your computer
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Pick one:
 
-### `npm test`
+- **VS Code:** install the **Live Server** extension, right-click `index.html` → *Open with Live Server*.
+- **Terminal:** `python3 -m http.server` in this folder, then open http://localhost:8000.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Allow camera access when the browser asks. (Browsers only allow the camera on `localhost` or `https://`.)
 
-### `npm run build`
+## Put it online with GitHub Pages
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Push to GitHub.
+2. On GitHub, open **Settings → Pages**.
+3. Under **Source**, choose **Deploy from a branch**, pick `main` and `/ (root)`, and save.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+After a minute it's live at `https://iijee13.github.io/PhotoBooth/`. Every push updates it.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Add a theme
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+In `themes.js`, copy a theme object (for example `lace_`), give it a new `id` and `name`, change the drawing, and add it to the `THEMES` list at the bottom. It shows up on the theme screen by itself, in all four sizes.
